@@ -69,7 +69,7 @@ function(test_2)
     set(processor "armv7")
     set(os "Generic")
     set(path "C:/Program Files/LLVM/bin/clang.exe")
-    set(backPath "C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/arm-none-eabi-gcc.exe")
+    set(backPath "C:/ST/STM32CubeCLT_1.23.0/GNU-tools-for-STM32/bin/arm-none-eabi-gcc.exe")
     set(target "arm-none-eabi")
     set(outputFile "${CMAKE_CURRENT_LIST_DIR}/../../../build/test/${currentFileNameNoExt}/${CMAKE_CURRENT_FUNCTION}/clang-gcc-arm-toolchain.cmake")
 
